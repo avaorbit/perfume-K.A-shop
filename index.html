@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100d0e">
+
+    <meta name="description"
+        content="K.A | عطرهایی برای ماندگار شدن. رایحه‌ای که حتی پس از رفتنت در خاطره‌ها می‌ماند.">
+
+    <title>K.A | perfume </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-effects" aria-hidden="true">
+        <div class="burgundy-glow"></div>
+        <div class="particles"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <a href="#home" class="logo" aria-label="K.A صفحه اصلی">
+            K.A
+        </a>
+
+        <nav class="main-nav" aria-label="منوی اصلی">
+            <a href="#home">خانه</a>
+            <a href="#collection">مجموعه عطرها</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">ارتباط با ما</a>
+        </nav>
+
+        <button class="cart-button" type="button" aria-label="باز کردن سبد خرید">
+            سبد خرید
+            <span class="cart-count">0</span>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-eyebrow">
+                    K.A PERFUME COLLECTION
+                </span>
+
+                <h1>
+                    بعضی حضورها<br>
+                    <span>فراموش نمی‌شوند.</span>
+                </h1>
+
+                <p class="hero-description">
+                    خاطره‌ای که هرگز از بین نمی‌رود.
+                </p>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="hero-image-frame">
+                    <img
+                        src="assets/img/hero-perfume.jpg"
+                        alt="نمایی از عطر مجموعه K.A"
+                        class="hero-image"
+                    >
+                </div>
+
+                <div class="hero-decoration-one"></div>
+                <div class="hero-decoration-two"></div>
+
+            </div>
+
+            <div class="hero-bottom-text">
+                <span>01 / THE ART OF SCENT</span>
+                <span>EST. K.A</span>
+            </div>
+
+        </section>
+
+        <!-- Intro -->
+        <section class="intro-section">
+
+            <span class="section-label">
+                BEYOND A FRAGRANCE
+            </span>
+
+            <p>
+                عطر فقط یک رایحه نیست؛
+                <strong>امضای حضور توست.</strong>
+            </p>
+
+        </section>
+
+        <!-- Collection -->
+        <section class="collection-section" id="collection">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">
+                        THE COLLECTION
+                    </span>
+
+                    <h2>مجموعه عطرها</h2>
+                </div>
+
+                <p>
+                    داستان تو، عطر تو.
+                </p>
+
+            </div>
+
+            <!-- Category Filters -->
+            <div class="category-filters">
+
+                <button class="filter-button active" type="button" data-filter="all">
+                    همه عطرها
+                </button>
+
+                <button class="filter-button" type="button" data-filter="women">
+                    زنانه
+                </button>
+
+                <button class="filter-button" type="button" data-filter="men">
+                    مردانه
+                </button>
+
+                <button class="filter-button" type="button" data-filter="unisex">
+                    مشترک
+                </button>
+
+            </div>
+
+            <!-- Products -->
+            <div class="product-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card"
+                    data-id="product-001"
+                    data-category="women"
+                    data-price="890000">
+
+                    <div class="product-image-container">
+
+                        <img
+                            src="assets/img/perfume-1.jpg"
+                            alt="عطر زنانه شماره یک"
+                            class="product-image"
+                            loading="lazy"
+                        >
+
+                        <span class="product-tag">
+                            پیشنهاد ویژه
+                        </span>
+
+                        <button class="add-to-cart"
+                            type="button"
+                            data-id="product-001">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            عطر زنانه
+                        </span>
+
+                        <h3 class="product-name">
+                            No. 01
+                        </h3>
+
+                        <p class="product-description">
+                            رایحه‌ای ظریف، عمیق و ماندگار.
+                        </p>
+
+                        <div class="product-price">
+                            ۸۹۰٬۰۰۰ تومان
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card"
+                    data-id="product-002"
+                    data-category="men"
+                    data-price="1050000">
+
+                    <div class="product-image-container">
+
+                        <img
+                            src="assets/img/perfume-2.jpg"
+                            alt="عطر مردانه شماره دو"
+                            class="product-image"
+                            loading="lazy"
+                        >
+
+                        <button class="add-to-cart"
+                            type="button"
+                            data-id="product-002">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            عطر مردانه
+                        </span>
+
+                        <h3 class="product-name">
+                            No. 02
+                        </h3>
+
+                        <p class="product-description">
+                            شخصیتی جسور با حضوری متفاوت.
+                        </p>
+
+                        <div class="product-price">
+                            ۱٬۰۵۰٬۰۰۰ تومان
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card"
+                    data-id="product-003"
+                    data-category="unisex"
+                    data-price="960000">
+
+                    <div class="product-image-container">
+
+                        <img
+                            src="assets/img/perfume-3.jpg"
+                            alt="عطر مشترک شماره سه"
+                            class="product-image"
+                            loading="lazy"
+                        >
+
+                        <span class="product-tag">
+                            محبوب
+                        </span>
+
+                        <button class="add-to-cart"
+                            type="button"
+                            data-id="product-003">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            عطر مشترک
+                        </span>
+
+                        <h3 class="product-name">
+                            No. 03
+                        </h3>
+
+                        <p class="product-description">
+                            تعادلی خاص میان لطافت و قدرت.
+                        </p>
+
+                        <div class="product-price">
+                            ۹۶۰٬۰۰۰ تومان
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card"
+                    data-id="product-004"
+                    data-category="women"
+                    data-price="780000">
+
+                    <div class="product-image-container">
+
+                        <img
+                            src="assets/img/perfume-4.jpg"
+                            alt="عطر زنانه شماره چهار"
+                            class="product-image"
+                            loading="lazy"
+                        >
+
+                        <button class="add-to-cart"
+                            type="button"
+                            data-id="product-004">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            عطر زنانه
+                        </span>
+
+                        <h3 class="product-name">
+                            No. 04
+                        </h3>
+
+                        <p class="product-description">
+                            رایحه‌ای آرام با اثری فراموش‌ نشدنی.
+                        </p>
+
+                        <div class="product-price">
+                            ۷۸۰٬۰۰۰ تومان
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Quote -->
+        <section class="quote-section">
+
+            <div class="quote-background" aria-hidden="true"></div>
+
+            <div class="quote-content">
+
+                <span class="section-label">
+                    THE SIGNATURE
+                </span>
+
+                <h2>
+                    تو می‌ری،<br>
+                    ولی موندی.
+                </h2>
+
+                <span class="quote-brand">
+                    K.A
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="about-section" id="about">
+
+            <div class="about-image">
+
+                <img
+                    src="assets/img/brand-story.jpg"
+                    alt="فضای هنری و هویت برند K.A"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-label">
+                    OUR STORY
+                </span>
+
+                <h2>
+                    فراتر از یک عطر
+                </h2>
+
+                <p>
+                    دیده نمی‌شود؛ احساس می‌شود.
+                </p>
+
+                <span class="about-signature">
+                    K.A PERFUMES
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section" id="contact">
+
+            <span class="section-label">
+                STAY CONNECTED
+            </span>
+
+            <h2>
+                در جریان تازه‌ترین رایحه‌ها باش.
+            </h2>
+
+            <p>
+                برای اطلاع از محصولات جدید و پیشنهادهای ویژه.
+            </p>
+
+            <form class="newsletter-form">
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="آدرس ایمیل شما"
+                    aria-label="آدرس ایمیل"
+                    autocomplete="email"
+                    required
+                >
+
+                <button type="submit">
+                    عضویت
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    K.A
+                </a>
+
+                <p>
+                    تو می‌ری، ولی موندی.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>دسترسی سریع</h3>
+
+                <a href="#home">خانه</a>
+                <a href="#collection">مجموعه عطرها</a>
+                <a href="#about">درباره ما</a>
+                <a href="#contact">ارتباط با ما</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>اطلاعات</h3>
+
+                <a href="#">قوانین و مقررات</a>
+                <a href="#">راهنمای خرید</a>
+                <a href="#">حریم خصوصی</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 K.A. All rights reserved.
+            </span>
+
+            <span>
+                DESIGNED WITH K.A
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- Shopping Cart -->
+    <div class="overlay"></div>
+
+    <aside class="cart-panel" aria-label="سبد خرید">
+
+        <div class="cart-header">
+
+            <h2>سبد خرید</h2>
+
+            <button class="close-cart"
+                type="button"
+                aria-label="بستن سبد خرید">
+                ×
+            </button>
+
+        </div>
+
+        <div class="cart-items">
+
+            <p class="empty-cart">
+                سبد خرید شما خالی است.
+            </p>
+
+        </div>
+
+        <div class="cart-total">
+
+            <span>مجموع:</span>
+
+            <strong>۰ تومان</strong>
+
+        </div>
+
+        <button class="checkout-button" type="button">
+            ادامه فرایند خرید
+        </button>
+
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
